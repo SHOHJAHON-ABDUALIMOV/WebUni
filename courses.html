@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebUni - Simple Education Page</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="img/favicon.ico" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Raleway:500,700"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap & Custom CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="bg-light py-3 shadow-sm">
+      <div class="container d-flex justify-content-between align-items-center">
+        <div class="logo d-flex align-items-center">
+          <img src="img/logo.png" alt="WebUni" height="40" />
+        </div>
+        <nav>
+          <ul class="nav">
+            <li class="nav-item">
+              <a href="index.html" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+            <li class="nav-item">
+              <a href="courses.html" class="nav-link">Courses</a>
+            </li>
+            <li class="nav-item">
+              <a href="blog.html" class="nav-link">News</a>
+            </li>
+            <li class="nav-item">
+              <a href="contact.html" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </nav>
+        <a href="#" class="btn btn-primary btn-sm">Login</a>
+      </div>
+    </header>
+
+    <!-- Page title -->
+    <section
+      class="text-center text-white py-5"
+      style="background: url('img/page-bg/1.jpg') center/cover"
+    >
+      <div class="container">
+        <h2>Courses</h2>
+        <p><a href="#" class="text-white-50">Home</a> / Courses</p>
+      </div>
+    </section>
+
+    <!-- Search -->
+    <section class="bg-dark text-white py-5">
+      <div class="container text-center">
+        <h3>Search your course</h3>
+        <form class="row justify-content-center mt-4">
+          <div class="col-md-4 mb-2">
+            <input type="text" class="form-control" placeholder="Course" />
+          </div>
+          <div class="col-md-4 mb-2">
+            <input type="text" class="form-control" placeholder="Category" />
+          </div>
+          <div class="col-md-2 mb-2">
+            <button class="btn btn-light w-100">Search</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Courses -->
+    <main class="py-5">
+      <div class="container">
+        <h3 class="text-center mb-4">Popular Courses</h3>
+        <div class="row g-4">
+          <div class="col-md-3 col-sm-6">
+            <div class="card">
+              <img src="img/courses/1.jpg" class="card-img-top" alt="" />
+              <div class="card-body">
+                <h5>Art & Crafts</h5>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <small class="text-muted">120 Students</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="card">
+              <img src="img/courses/2.jpg" class="card-img-top" alt="" />
+              <div class="card-body">
+                <h5>IT Development</h5>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <small class="text-muted">95 Students</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="card">
+              <img src="img/courses/3.jpg" class="card-img-top" alt="" />
+              <div class="card-body">
+                <h5>Graphic Design</h5>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <small class="text-muted">80 Students</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-sm-6">
+            <div class="card">
+              <img src="img/courses/4.jpg" class="card-img-top" alt="" />
+              <div class="card-body">
+                <h5>Photography</h5>
+                <p>Lorem ipsum dolor sit amet.</p>
+                <small class="text-muted">60 Students</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Banner -->
+    <section class="bg-primary text-white text-center py-5">
+      <div class="container">
+        <h2>Join Our Community Now!</h2>
+        <p>Start learning and improving your skills today.</p>
+        <a href="#" class="btn btn-light mt-3">Register Now</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+      <p>
+        &copy;
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        WebUni. All rights reserved.
+      </p>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

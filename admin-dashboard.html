@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - WebUni</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/font-awesome.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/admin-dashboard.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header-section">
+      <div class="container">
+        <div class="logo">
+          <a href="index.html"><img src="img/logo.png" alt="" /></a>
+        </div>
+        <div class="nav-menu">
+          <nav class="mainmenu">
+            <ul>
+              <li><a href="index.html">Bosh sahifa</a></li>
+              <li><a href="courses.html">Kurslar</a></li>
+              <li><a href="dashboard.html">O‘quvchi Dashboard</a></li>
+              <li class="active"><a href="admin-dashboard.html">Admin</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Admin Panel -->
+    <section class="admin-section spad">
+      <div class="container-fluid">
+        <div class="row">
+          <!-- Sidebar -->
+          <div class="col-lg-2 col-md-3 admin-sidebar">
+            <h4>Admin Panel</h4>
+            <ul>
+              <li class="active">📊 Statistika</li>
+              <li>📚 Kurslar</li>
+              <li>👨‍🎓 O‘quvchilar</li>
+              <li>➕ Kurs qo‘shish</li>
+              <li>⚙️ Sozlamalar</li>
+            </ul>
+          </div>
+
+          <!-- Content -->
+          <div class="col-lg-10 col-md-9 admin-content">
+            <div class="stats-row">
+              <div class="stat-card">
+                <h3 id="courseCount">0</h3>
+                <p>Kurslar</p>
+              </div>
+              <div class="stat-card">
+                <h3 id="studentCount">0</h3>
+                <p>O‘quvchilar</p>
+              </div>
+              <div class="stat-card">
+                <h3>$<span id="income">0</span></h3>
+                <p>Daromad</p>
+              </div>
+            </div>
+
+            <!-- Kurslar ro‘yxati -->
+            <h4 class="section-title">📘 Kurslar ro‘yxati</h4>
+            <div id="adminCourseList" class="row"></div>
+
+            <!-- Kurs qo‘shish -->
+            <div class="add-course-box">
+              <h4>➕ Yangi kurs qo‘shish</h4>
+              <input type="text" id="courseName" placeholder="Kurs nomi" />
+              <input
+                type="text"
+                id="courseImg"
+                placeholder="Rasm manzili (img/courses/1.jpg)"
+              />
+              <button id="addCourseBtn" class="btn btn-primary">
+                Qo‘shish
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+  </body>
+</html>
